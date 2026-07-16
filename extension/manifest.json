@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "IDM Extension",
+  "version": "1.0",
+  "description": "Intercepts browser downloads and hands them to IDM",
+
+  "permissions": [
+    "downloads",
+    "storage",
+    "cookies"
+  ],
+
+  "host_permissions": [
+    "<all_urls>"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "IDM"
+  }
+}
